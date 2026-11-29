@@ -245,7 +245,7 @@ const txt=()=>{const w=$("#b1").value||$("#b1").placeholder,o=$("#b2").value||$(
 const flash=()=>{const k=$("#ok");k.classList.add("on");setTimeout(()=>k.classList.remove("on"),1600)};
 $("#cp").onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(txt()).then(flash)};
 $("#sh").onclick=()=>{navigator.share?navigator.share({title:"A new brief",text:txt()}).catch(()=>{}):$("#cp").click()};
-const sb=$("#send");sb.onclick=()=>{location.href="mailto:hello@sakilhossain.com?subject="+encodeURIComponent("A new brief")+"&body="+encodeURIComponent("Hi Sakil, "+txt()+" Could we talk?")};
+const sb=$("#send");sb.onclick=()=>{location.href="mailto:shakil.khan09000@gmail.com?subject="+encodeURIComponent("A new brief")+"&body="+encodeURIComponent("Hi Sakil, "+txt()+" Could we talk?")};
 sb.addEventListener("mousemove",ev=>{const r=sb.getBoundingClientRect();sb.style.transform=`translate(${.3*(ev.clientX-r.left-r.width/2)}px,${.4*(ev.clientY-r.top-r.height/2)}px)`});sb.addEventListener("mouseleave",()=>sb.style.transform="");
 /* start */
 if(RM||location.hash=="#build"){finish();if(location.hash=="#build")go("build",false)}else requestAnimationFrame(tick);
